@@ -246,7 +246,8 @@
   .result-spec{font-size:.72rem; font-weight:400; color:var(--muted-2)}
 
   /* ---------- Manage link / dialog ---------- */
-  .manage-link-wrap{max-width:920px; margin:14px auto 0; text-align:right}
+  .manage-link-wrap{max-width:920px; margin:14px auto 0; display:flex; align-items:center; justify-content:space-between; gap:8px}
+  .image-search-status{font-size:.78rem; color:var(--muted); padding:4px 6px}
   .manage-link{
     background:none; border:none; color:var(--muted); font-size:.78rem; cursor:pointer;
     padding:4px 6px; text-decoration:underline; text-underline-offset:2px;
@@ -316,6 +317,11 @@
   </div>
 </div>
 <div class="manage-link-wrap">
+  <span>
+    <button type="button" class="manage-link" id="imageSearchBtn">📷 Cerca da una foto</button>
+    <input type="file" id="imageSearchInput" accept="image/*" capture="environment" hidden>
+    <span id="imageSearchStatus" class="image-search-status"></span>
+  </span>
   <button type="button" class="manage-link" id="manageBtn">⚙ Gestione fornitori</button>
 </div>
 
@@ -931,6 +937,87 @@ document.getElementById("clearAlias").onclick = ()=>{
   aliasInput.value = "";
   aliasInput.focus();
   render();
+};
+
+// ---------------------------------------------------------------------
+// Ricerca per immagine: carica una foto, un piccolo worker (Cloudflare,
+// vedi image-search-worker/) la gira a Gemini per riconoscere il
+// materiale lapideo, e usiamo il primo suggerimento per cercare.
+// ---------------------------------------------------------------------
+const IMAGE_SEARCH_WORKER_URL = "https://magazzino-ricerca-immagine.morofrancesco955.workers.dev";
+const IMAGE_SEARCH_APP_KEY = "Tae8MN4nvjKh_3NwyYqixXUHnYm0m7n9";
+
+function resizeImageForUpload(file, maxDim){
+  return new Promise((resolve, reject)=>{
+    const img = new Image();
+    const url = URL.createObjectURL(file);
+    img.onload = ()=>{
+      URL.revokeObjectURL(url);
+      let { width, height } = img;
+      if(width > maxDim || height > maxDim){
+        const scale = maxDim / Math.max(width, height);
+        width = Math.round(width * scale);
+        height = Math.round(height * scale);
+      }
+      const canvas = document.createElement("canvas");
+      canvas.width = width; canvas.height = height;
+      canvas.getContext("2d").drawImage(img, 0, 0, width, height);
+      const dataUrl = canvas.toDataURL("image/jpeg", 0.82);
+      resolve(dataUrl.split(",")[1]);
+    };
+    img.onerror = ()=> { URL.revokeObjectURL(url); reject(new Error("Immagine non valida")); };
+    img.src = url;
+  });
+}
+
+const imageSearchBtn = document.getElementById("imageSearchBtn");
+const imageSearchInput = document.getElementById("imageSearchInput");
+const imageSearchStatus = document.getElementById("imageSearchStatus");
+
+imageSearchBtn.onclick = ()=> imageSearchInput.click();
+
+imageSearchInput.onchange = async ()=>{
+  const file = imageSearchInput.files[0];
+  imageSearchInput.value = "";
+  if(!file) return;
+
+  imageSearchStatus.textContent = "Analizzo la foto...";
+  try{
+    const imageBase64 = await resizeImageForUpload(file, 1024);
+    const resp = await fetch(IMAGE_SEARCH_WORKER_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-App-Key": IMAGE_SEARCH_APP_KEY },
+      body: JSON.stringify({ imageBase64, mimeType: "image/jpeg" }),
+    });
+    const data = await resp.json().catch(()=>({}));
+    if(!resp.ok) throw new Error(data.error || ("HTTP " + resp.status));
+
+    const guesses = Array.isArray(data.guesses) ? data.guesses : [];
+    if(!guesses.length){
+      imageSearchStatus.textContent = "Non sono riuscito a riconoscere il materiale.";
+      searchInput.value = "";
+      render();
+      return;
+    }
+
+    searchInput.value = guesses[0];
+    render();
+    const rest = guesses.slice(1);
+    imageSearchStatus.innerHTML = "Rilevato: <strong>" + escapeHtml(guesses[0]) + "</strong>"
+      + (rest.length ? " — potrebbe anche essere: " + rest.map(g=>
+          `<a href="#" class="image-search-alt" data-term="${escapeAttr(g)}">${escapeHtml(g)}</a>`
+        ).join(", ") : "");
+    imageSearchStatus.querySelectorAll(".image-search-alt").forEach(a=>{
+      a.onclick = (e)=>{
+        e.preventDefault();
+        searchInput.value = a.dataset.term;
+        render();
+      };
+    });
+  }catch(err){
+    console.error("Ricerca per immagine fallita:", err);
+    imageSearchStatus.textContent = "Errore durante l'analisi della foto. Riprova o cerca a mano.";
+  }
 };
 async function loadFornitoriBase(){
   const resp = await fetch('data/fornitori.json', {cache:'no-store'});
