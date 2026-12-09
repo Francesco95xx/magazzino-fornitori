@@ -30,7 +30,10 @@ function jsonResponse(obj, status = 200) {
 
 const PROMPT = `Sei un esperto di marmi, graniti, quarziti, onici e pietre naturali usate nell'edilizia e nell'arredamento in Italia.
 Guarda la foto di questa lastra/blocco di pietra e indica quali materiali lapidei commerciali potrebbe essere, in ordine di probabilita' decrescente.
-Rispondi SOLO con un array JSON di 1-5 stringhe contenenti i nomi commerciali piu' plausibili, cosi' come sono conosciuti nel settore marmi (es. "Calacatta", "Nero Marquina", "Patagonia", "Taj Mahal", "Azul Macaubas"). Nessun markdown, nessuna spiegazione, nessun altro testo oltre all'array JSON. Se la foto non mostra una pietra naturale o non riesci a formulare ipotesi plausibili, rispondi con [].`;
+La tua risposta DEVE essere solo un array JSON valido di 1-5 stringhe, nient'altro: niente spiegazioni, niente markdown, niente testo prima o dopo. Il primo carattere della risposta deve essere [ e l'ultimo deve essere ].
+Usa i nomi commerciali come sono conosciuti nel settore marmi (es. "Calacatta", "Nero Marquina", "Patagonia", "Taj Mahal", "Azul Macaubas"). Se la foto non mostra una pietra naturale o non riesci a formulare ipotesi plausibili, rispondi con [].
+
+Esempio di risposta corretta: ["Calacatta","Statuario"]`;
 
 export default {
   async fetch(request, env) {
@@ -76,7 +79,7 @@ export default {
                 parts: [{ text: PROMPT }, { inline_data: { mime_type: mimeType, data: imageBase64 } }],
               },
             ],
-            generationConfig: { temperature: 0.2, maxOutputTokens: 200 },
+            generationConfig: { temperature: 0.2, maxOutputTokens: 1024 },
           }),
         }
       );
@@ -94,14 +97,15 @@ export default {
 
     let guesses = [];
     try {
-      const cleaned = text
-        .trim()
-        .replace(/^```json\s*/i, "")
-        .replace(/^```\s*/, "")
-        .replace(/```\s*$/, "");
-      const parsed = JSON.parse(cleaned);
-      if (Array.isArray(parsed)) {
-        guesses = parsed.filter((x) => typeof x === "string" && x.trim()).slice(0, 5);
+      // Il modello a volte aggiunge testo prima/dopo nonostante le istruzioni:
+      // prendiamo solo la porzione tra la prima "[" e l'ultima "]".
+      const start = text.indexOf("[");
+      const end = text.lastIndexOf("]");
+      if (start !== -1 && end !== -1 && end > start) {
+        const parsed = JSON.parse(text.slice(start, end + 1));
+        if (Array.isArray(parsed)) {
+          guesses = parsed.filter((x) => typeof x === "string" && x.trim()).slice(0, 5);
+        }
       }
     } catch (e) {
       guesses = [];
