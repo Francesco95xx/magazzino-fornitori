@@ -214,6 +214,8 @@
   .no-results .icon{font-size:2.4rem; margin-bottom:10px; opacity:.7}
   .no-results h3{color:var(--text); font-size:1.1rem; margin:0 0 6px}
   .no-results p{font-size:.88rem; margin:0; line-height:1.5}
+  .no-results-search-link{display:inline-block; margin-top:4px; color:var(--accent-dark); font-weight:700; text-decoration:none}
+  .no-results-search-link:hover{text-decoration:underline}
   .empty-state{
     max-width:520px; margin:60px auto; text-align:center; color:var(--muted-2);
   }
@@ -330,6 +332,7 @@
   <div class="icon">🔍</div>
   <h3>Nessun fornitore trovato</h3>
   <p>Nessuno dei fornitori ha in magazzino un materiale che corrisponde a questa ricerca.</p>
+  <p><a id="noResultsSearchLink" href="#" target="_blank" rel="noopener" class="no-results-search-link">Cerca su Perplexity ↗</a></p>
 </div>
 
 <dialog id="editDialog" class="wide">
@@ -504,6 +507,17 @@ function updateHiddenCount(){
   if(el) el.textContent = hidden.size ? `(${hidden.size})` : "";
 }
 
+function setNoResultsSearchLink(term){
+  const link = document.getElementById("noResultsSearchLink");
+  if(!link) return;
+  const clean = (term||"").trim();
+  const q = clean
+    ? `chi vende "${clean}" marmo o granito, magazzino lastre online`
+    : "fornitori marmo granito magazzino online";
+  link.href = "https://www.perplexity.ai/search?q=" + encodeURIComponent(q);
+  link.textContent = clean ? `Cerca "${clean}" su Perplexity ↗` : "Cerca su Perplexity ↗";
+}
+
 function render(){
   const rawQuery = document.getElementById("search").value.trim();
   const query = normalize(rawQuery);
@@ -540,6 +554,7 @@ function render(){
     resultsList.style.display = "none";
     noResultsEl.style.display = "block";
     statsEl.innerHTML = "";
+    setNoResultsSearchLink(rawQuery || aliasRaw);
     return;
   }
   noResultsEl.style.display = "none";
