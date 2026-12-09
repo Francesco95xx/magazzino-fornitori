@@ -79,7 +79,11 @@ export default {
                 parts: [{ text: PROMPT }, { inline_data: { mime_type: mimeType, data: imageBase64 } }],
               },
             ],
-            generationConfig: { temperature: 0.2, maxOutputTokens: 1024 },
+            generationConfig: {
+              temperature: 0.2,
+              maxOutputTokens: 512,
+              thinkingConfig: { thinkingBudget: 0 },
+            },
           }),
         }
       );
