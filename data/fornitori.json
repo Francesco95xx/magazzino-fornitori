@@ -128457,161 +128457,4027 @@
   {
     "id": "marmoelite",
     "nome": "Marmo Elite",
-    "url": "https://www.marmoelite.com/lastra",
+    "url": "https://marmoelite.iblocky.it/public-blocks/marmo-elite-srl?type=slab",
     "stato": "scraped",
-    "note": "Elenco letto dagli h3 di ogni lastra dopo scroll infinito fino a stabilizzazione (browser headed per evitare il throttling in background) — scraping automatico notturno.",
+    "note": "Magazzino lastre in tempo reale — dati letti dall'API blocchi (commesse/all) del gestionale iblocky.it, con spessore/lavorazione/numero blocco per pezzo.",
     "materiali": [
       {
+        "nome": "Amazzonite",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1793",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "ME1040",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          }
+        ]
+      },
+      {
+        "nome": "Arabescato",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1791",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          }
+        ]
+      },
+      {
+        "nome": "Arabescato Corchia",
+        "alias": [],
+        "spessori": [
+          1.8,
+          2
+        ],
+        "lavorazioni": [
+          "Levigato",
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME2011",
+            "spessore": "2",
+            "lavorazione": "Levigato, Lucido",
+            "quantita": 65
+          },
+          {
+            "numero": "ME1629",
+            "spessore": "1.8",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          }
+        ]
+      },
+      {
+        "nome": "Arabescato Orobico Grigio",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1704",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          }
+        ]
+      },
+      {
+        "nome": "Aurelius Gold",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Levigato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1990",
+            "spessore": "2",
+            "lavorazione": "Levigato",
+            "quantita": 36
+          }
+        ]
+      },
+      {
         "nome": "Azul Macaubas",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2,
+          2.5
+        ],
+        "lavorazioni": [
+          "Lucido",
+          "Satinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1000-18",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          },
+          {
+            "numero": "ME1537",
+            "spessore": "2/2.5",
+            "lavorazione": "Lucido, Satinato",
+            "quantita": 31
+          }
+        ]
+      },
+      {
+        "nome": "Bardiglio",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME0929-18",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 8
+          },
+          {
+            "numero": "ME0946-18",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 6
+          },
+          {
+            "numero": "ME0944-18",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 4
+          }
+        ]
+      },
+      {
+        "nome": "Belvedere",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido",
+          "Satinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1868",
+            "spessore": "2",
+            "lavorazione": "Satinato, Lucido",
+            "quantita": 2
+          }
+        ]
+      },
+      {
+        "nome": "Bianco Apuano",
+        "alias": [],
+        "spessori": [
+          2,
+          3,
+          6
+        ],
+        "lavorazioni": [
+          "Lucido",
+          "Satinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN0790-18",
+            "spessore": "2",
+            "lavorazione": "Satinato",
+            "quantita": 9
+          },
+          {
+            "numero": "ME0747-17",
+            "spessore": "2/3/6",
+            "lavorazione": "Lucido, Satinato",
+            "quantita": 32
+          }
+        ]
+      },
+      {
+        "nome": "Bianco Carrara",
+        "alias": [],
+        "spessori": [
+          2,
+          3
+        ],
+        "lavorazioni": [
+          "Levigato",
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1491",
+            "spessore": "2",
+            "lavorazione": "Lucido, Levigato",
+            "quantita": 42
+          },
+          {
+            "numero": "ME1872",
+            "spessore": "3",
+            "lavorazione": "Levigato",
+            "quantita": 13
+          },
+          {
+            "numero": "ME1852",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 22
+          }
+        ]
       },
       {
         "nome": "Bianco Carrara \"C\"",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Levigato"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1436",
+            "spessore": "2",
+            "lavorazione": "Levigato",
+            "quantita": 20
+          }
+        ]
+      },
+      {
+        "nome": "Bianco Dolomiti",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido",
+          "Patinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1068",
+            "spessore": "2",
+            "lavorazione": "Lucido, Patinato",
+            "quantita": 12
+          }
+        ]
+      },
+      {
+        "nome": "Bianco Lasa Covelano",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1307",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 5
+          },
+          {
+            "numero": "ME1766",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 4
+          }
+        ]
+      },
+      {
+        "nome": "Bianco Lillac",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1433",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 8
+          },
+          {
+            "numero": "ME1370",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 4
+          }
+        ]
+      },
+      {
+        "nome": "Bianco Michelangelo",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Skizzo "
+        ],
+        "blocchi": [
+          {
+            "numero": "ME0760-17",
+            "spessore": "2",
+            "lavorazione": "Skizzo ",
+            "quantita": 6
+          }
+        ]
+      },
+      {
+        "nome": "Bianco Namibia/Rhino",
+        "alias": [],
+        "spessori": [
+          2,
+          3
+        ],
+        "lavorazioni": [
+          "Levigato",
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1969",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 28
+          },
+          {
+            "numero": "ME1966",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 64
+          },
+          {
+            "numero": "ME1851",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 8
+          },
+          {
+            "numero": "ME1631",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "ME1223",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 4
+          },
+          {
+            "numero": "ME1975",
+            "spessore": "3",
+            "lavorazione": "Lucido",
+            "quantita": 11
+          },
+          {
+            "numero": "ME1968",
+            "spessore": "2",
+            "lavorazione": "Levigato",
+            "quantita": 10
+          },
+          {
+            "numero": "ME1943",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 44
+          }
+        ]
+      },
+      {
+        "nome": "Bianco Neve Grana Grossa",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME0490-15",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 7
+          }
+        ]
+      },
+      {
+        "nome": "Bianco Statuarietto",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Levigato",
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1030",
+            "spessore": "2",
+            "lavorazione": "Levigato, Lucido",
+            "quantita": 2
+          },
+          {
+            "numero": "ME2018",
+            "spessore": "2",
+            "lavorazione": "Levigato",
+            "quantita": 76
+          },
+          {
+            "numero": "ME1818",
+            "spessore": "2",
+            "lavorazione": "Levigato, Lucido",
+            "quantita": 16
+          }
+        ]
+      },
+      {
+        "nome": "Bianco Thassos",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN0919",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 4
+          },
+          {
+            "numero": "IN1180",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 5
+          }
+        ]
+      },
+      {
+        "nome": "Bianco Thassos Venato",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1144",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 15
+          },
+          {
+            "numero": "IN1145",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 10
+          }
+        ]
+      },
+      {
+        "nome": "Blue Roma",
+        "alias": [],
+        "spessori": [
+          3
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1556",
+            "spessore": "3",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          }
+        ]
+      },
+      {
+        "nome": "Botanic Green",
+        "alias": [],
+        "spessori": [
+          3
+        ],
+        "lavorazioni": [
+          "Lucido",
+          "Retinato+resinato+grezzo"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1310",
+            "spessore": "3",
+            "lavorazione": "Lucido, Retinato+resinato+grezzo",
+            "quantita": 16
+          }
+        ]
+      },
+      {
+        "nome": "Breccia",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido",
+          "Satinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1328",
+            "spessore": "2",
+            "lavorazione": "Lucido, Satinato",
+            "quantita": 20
+          }
+        ]
       },
       {
         "nome": "Breccia Firenze",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1422",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          }
+        ]
+      },
+      {
+        "nome": "Breche De Vendome",
+        "alias": [],
+        "spessori": [
+          1.6,
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1864",
+            "spessore": "1.6/2",
+            "lavorazione": "Lucido",
+            "quantita": 16
+          }
+        ]
       },
       {
         "nome": "Bronzite",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1765",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "ME1762",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 4
+          }
+        ]
+      },
+      {
+        "nome": "Brown Carnelian",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN0403-14",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          }
+        ]
       },
       {
         "nome": "Brown Chocolate",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido",
+          "Satinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1482",
+            "spessore": "2",
+            "lavorazione": "Lucido, Satinato",
+            "quantita": 22
+          }
+        ]
       },
       {
-        "nome": "Calacatta Aura",
-        "alias": []
+        "nome": "Calacatta",
+        "alias": [],
+        "spessori": [
+          1,
+          2
+        ],
+        "lavorazioni": [
+          "Levigato",
+          "Lucido",
+          "Lucido macchia aperta"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1081",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 6
+          },
+          {
+            "numero": "ME0851-18",
+            "spessore": "2",
+            "lavorazione": "Lucido macchia aperta",
+            "quantita": 3
+          },
+          {
+            "numero": "ME0849-18",
+            "spessore": "1",
+            "lavorazione": "Lucido",
+            "quantita": 4
+          },
+          {
+            "numero": "ME2012",
+            "spessore": "2",
+            "lavorazione": "Levigato",
+            "quantita": 16
+          },
+          {
+            "numero": "ME1308",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          },
+          {
+            "numero": "ME1416",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 15
+          },
+          {
+            "numero": "ME1819",
+            "spessore": "2",
+            "lavorazione": "Lucido, Levigato",
+            "quantita": 14
+          }
+        ]
       },
       {
         "nome": "Calacatta Borghini",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1311",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 5
+          },
+          {
+            "numero": "ME1299",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "ME1991",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 63
+          }
+        ]
       },
       {
         "nome": "Calacatta Cremo",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Levigato",
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1435",
+            "spessore": "2",
+            "lavorazione": "Levigato",
+            "quantita": 26
+          },
+          {
+            "numero": "ME2022",
+            "spessore": "2",
+            "lavorazione": "Levigato, Lucido",
+            "quantita": 27
+          }
+        ]
       },
       {
         "nome": "Calacatta Cremo Manhattan",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Levigato"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1437",
+            "spessore": "2",
+            "lavorazione": "Levigato",
+            "quantita": 26
+          }
+        ]
+      },
+      {
+        "nome": "Calacatta Dorothea",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1627",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 15
+          }
+        ]
+      },
+      {
+        "nome": "Calacatta Elite",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME0584-15",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 12
+          }
+        ]
+      },
+      {
+        "nome": "Calacatta Iron",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1402",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 24
+          },
+          {
+            "numero": "IN1331",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          }
+        ]
       },
       {
         "nome": "Calacatta Light Gold",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Levigato",
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1404",
+            "spessore": "2",
+            "lavorazione": "Levigato",
+            "quantita": 31
+          },
+          {
+            "numero": "IN1367",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 5
+          }
+        ]
       },
       {
         "nome": "Calacatta Lincoln",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2,
+          3
+        ],
+        "lavorazioni": [
+          "Levigato",
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1400",
+            "spessore": "3",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "ME1167",
+            "spessore": "2",
+            "lavorazione": "Levigato",
+            "quantita": 3
+          }
+        ]
       },
       {
         "nome": "Calacatta Macchia Vecchia",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Levigato"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1434",
+            "spessore": "2",
+            "lavorazione": "Levigato",
+            "quantita": 16
+          },
+          {
+            "numero": "IN1420",
+            "spessore": "2",
+            "lavorazione": "Levigato",
+            "quantita": 14
+          }
+        ]
+      },
+      {
+        "nome": "Calacatta Monet",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Resinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1421",
+            "spessore": "2",
+            "lavorazione": "Resinato",
+            "quantita": 4
+          }
+        ]
+      },
+      {
+        "nome": "Calacatta Nobile",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1836",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 15
+          }
+        ]
+      },
+      {
+        "nome": "Calacatta Rhino",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Levigato",
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME0529",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          },
+          {
+            "numero": "ME1820",
+            "spessore": "2",
+            "lavorazione": "Levigato, Lucido",
+            "quantita": 9
+          }
+        ]
+      },
+      {
+        "nome": "Calacatta Uragano",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1508",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 31
+          }
+        ]
+      },
+      {
+        "nome": "Calacatta Vagli Oro",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Levigato",
+          "Retinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1410",
+            "spessore": "2",
+            "lavorazione": "Retinato",
+            "quantita": 7
+          },
+          {
+            "numero": "ME2028",
+            "spessore": "2",
+            "lavorazione": "Levigato",
+            "quantita": 9
+          },
+          {
+            "numero": "ME1941",
+            "spessore": "2",
+            "lavorazione": "Levigato",
+            "quantita": 1
+          }
+        ]
+      },
+      {
+        "nome": "Calacatta Viola",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME2020",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 7
+          },
+          {
+            "numero": "IN1361",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 9
+          },
+          {
+            "numero": "ME1648",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 15
+          }
+        ]
+      },
+      {
+        "nome": "Calcite Blue",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1119",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          }
+        ]
+      },
+      {
+        "nome": "Carmen Black",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido",
+          "Satinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1763",
+            "spessore": "2",
+            "lavorazione": "Satinato, Lucido",
+            "quantita": 21
+          }
+        ]
+      },
+      {
+        "nome": "Ceppo Grigio",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Levigato",
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1725",
+            "spessore": "2",
+            "lavorazione": "Lucido, Levigato",
+            "quantita": 38
+          }
+        ]
+      },
+      {
+        "nome": "Ceppo Rosso",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido",
+          "Satinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1726",
+            "spessore": "2",
+            "lavorazione": "Satinato, Lucido",
+            "quantita": 25
+          }
+        ]
       },
       {
         "nome": "Cremo Delicato",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1468",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 16
+          },
+          {
+            "numero": "IN0761-18",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          },
+          {
+            "numero": "ME1470",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 27
+          }
+        ]
       },
       {
         "nome": "Cristallo Frost",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME2074",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 52
+          }
+        ]
+      },
+      {
+        "nome": "Cristallo Murano",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1936",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 10
+          }
+        ]
+      },
+      {
+        "nome": "Cristallo Pink",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1806",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 7
+          }
+        ]
+      },
+      {
+        "nome": "Cristallo Smeraldo",
+        "alias": [],
+        "spessori": [
+          1.5,
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1731",
+            "spessore": "1.5/2",
+            "lavorazione": "Lucido",
+            "quantita": 43
+          }
+        ]
+      },
+      {
+        "nome": "Cristallo Vitro",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1842",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          }
+        ]
       },
       {
         "nome": "Crystal Ametista",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1628",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 4
+          }
+        ]
+      },
+      {
+        "nome": "Dolcevita",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME0685-16",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          }
+        ]
+      },
+      {
+        "nome": "Dover White",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1804",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 44
+          }
+        ]
+      },
+      {
+        "nome": "Elegant Brown",
+        "alias": [],
+        "spessori": [
+          1.7
+        ],
+        "lavorazioni": [
+          "Satinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME0212-13",
+            "spessore": "1.7",
+            "lavorazione": "Satinato",
+            "quantita": 9
+          }
+        ]
+      },
+      {
+        "nome": "Emerald Quarzite",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1122",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "ME1650",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 4
+          }
+        ]
+      },
+      {
+        "nome": "Evelyn Blue",
+        "alias": [],
+        "spessori": [
+          1.1,
+          2
+        ],
+        "lavorazioni": [
+          "Lucido",
+          "Sabbiato",
+          "Sandwaterjet"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME0723-17",
+            "spessore": "2",
+            "lavorazione": "Sandwaterjet, Sabbiato",
+            "quantita": 3
+          },
+          {
+            "numero": "ME0722-17",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 4
+          },
+          {
+            "numero": "ME0724-17",
+            "spessore": "1.1",
+            "lavorazione": "Lucido",
+            "quantita": 13
+          }
+        ]
+      },
+      {
+        "nome": "Explosion Blue",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido",
+          "Satinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1529",
+            "spessore": "2",
+            "lavorazione": "Lucido, Satinato",
+            "quantita": 22
+          }
+        ]
       },
       {
         "nome": "Fantastico Arni Viola",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Retinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1409",
+            "spessore": "2",
+            "lavorazione": "Retinato",
+            "quantita": 2
+          }
+        ]
+      },
+      {
+        "nome": "Fiordaliso",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN0513-15",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 12
+          }
+        ]
       },
       {
         "nome": "Giallo Imperiale",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2,
+          3
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1474",
+            "spessore": "3",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          },
+          {
+            "numero": "ME1512",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 22
+          }
+        ]
       },
       {
         "nome": "Golden Spyder",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1076",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          }
+        ]
+      },
+      {
+        "nome": "Green Beauty",
+        "alias": [],
+        "spessori": [
+          1.3,
+          1.7
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1392",
+            "spessore": "1.3/1.7",
+            "lavorazione": "Lucido",
+            "quantita": 28
+          }
+        ]
+      },
+      {
+        "nome": "Grey Agate",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN0538-15",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          }
+        ]
+      },
+      {
+        "nome": "Grey Collemandina",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Levigato",
+          "Lucido",
+          "Satinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1360",
+            "spessore": "2",
+            "lavorazione": "Levigato, Satinato, Lucido",
+            "quantita": 30
+          },
+          {
+            "numero": "ME1283",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 15
+          }
+        ]
+      },
+      {
+        "nome": "Grey Roots",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1326",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 13
+          },
+          {
+            "numero": "IN1327",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 15
+          }
+        ]
+      },
+      {
+        "nome": "Invisible Grey",
+        "alias": [],
+        "spessori": [
+          2,
+          3
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1652",
+            "spessore": "2/3",
+            "lavorazione": "Lucido",
+            "quantita": 28
+          }
+        ]
+      },
+      {
+        "nome": "Invisible Grey Gold",
+        "alias": [],
+        "spessori": [
+          1.3,
+          3
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1502",
+            "spessore": "1.3/3",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          }
+        ]
+      },
+      {
+        "nome": "Italian Rainbow",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME0543-15",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          }
+        ]
       },
       {
         "nome": "Luminous",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1210",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 12
+          }
+        ]
       },
       {
         "nome": "Makalu",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2,
+          3
+        ],
+        "lavorazioni": [
+          "Fiammato e patinato",
+          "Satinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1735",
+            "spessore": "2/3",
+            "lavorazione": "Fiammato e patinato, Satinato",
+            "quantita": 32
+          }
+        ]
+      },
+      {
+        "nome": "Malachite",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1356",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 10
+          },
+          {
+            "numero": "ME1359",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 6
+          },
+          {
+            "numero": "ME1357",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 17
+          }
+        ]
+      },
+      {
+        "nome": "Nero Belgio",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Sabbiato e spazzolato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME0881-18",
+            "spessore": "2",
+            "lavorazione": "Sabbiato e spazzolato",
+            "quantita": 3
+          },
+          {
+            "numero": "ME0794-17",
+            "spessore": "2",
+            "lavorazione": "Sabbiato e spazzolato",
+            "quantita": 5
+          }
+        ]
+      },
+      {
+        "nome": "Nero Port Laurent",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Levigato",
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1651",
+            "spessore": "2",
+            "lavorazione": "Lucido, Levigato",
+            "quantita": 6
+          }
+        ]
+      },
+      {
+        "nome": "Nero Portoro Commerciale",
+        "alias": [],
+        "spessori": [
+          3
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME0347-14",
+            "spessore": "3",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          }
+        ]
       },
       {
         "nome": "Nero Portoro Extra",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1368",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          },
+          {
+            "numero": "IN1391",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 17
+          },
+          {
+            "numero": "ME0788-17",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          }
+        ]
+      },
+      {
+        "nome": "New Blue Louise",
+        "alias": [],
+        "spessori": [
+          2,
+          2.5,
+          3
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME0379-14",
+            "spessore": "2/2.5/3",
+            "lavorazione": "Lucido",
+            "quantita": 17
+          }
+        ]
       },
       {
         "nome": "New Four Seasons",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido",
+          "Pelle"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1826",
+            "spessore": "2",
+            "lavorazione": "Pelle, Lucido",
+            "quantita": 25
+          },
+          {
+            "numero": "ME1834",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 17
+          }
+        ]
+      },
+      {
+        "nome": "New Portoro",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1343",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 20
+          }
+        ]
+      },
+      {
+        "nome": "Ocean Storm",
+        "alias": [],
+        "spessori": [
+          1.8
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1401",
+            "spessore": "1.8",
+            "lavorazione": "Lucido",
+            "quantita": 12
+          },
+          {
+            "numero": "IN1400",
+            "spessore": "1.8",
+            "lavorazione": "Lucido",
+            "quantita": 17
+          }
+        ]
       },
       {
         "nome": "Onice Azzurro",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1865",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 5
+          },
+          {
+            "numero": "ME1799",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 6
+          },
+          {
+            "numero": "ME1780",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 8
+          },
+          {
+            "numero": "ME1656",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 5
+          },
+          {
+            "numero": "ME1422",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "IN1238",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 4
+          },
+          {
+            "numero": "ME1673",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 16
+          },
+          {
+            "numero": "ME1572",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 8
+          },
+          {
+            "numero": "ME1413",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 7
+          },
+          {
+            "numero": "ME1336",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "ME1335",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          }
+        ]
       },
       {
         "nome": "Onice Bianco",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          1,
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1772",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 14
+          },
+          {
+            "numero": "ME1815",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 5
+          },
+          {
+            "numero": "ME2044",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 19
+          },
+          {
+            "numero": "ME2042",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 21
+          },
+          {
+            "numero": "ME2037",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 58
+          },
+          {
+            "numero": "ME2045",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 15
+          },
+          {
+            "numero": "ME2043",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 7
+          },
+          {
+            "numero": "ME1423",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 7
+          },
+          {
+            "numero": "ME1776",
+            "spessore": "1/2",
+            "lavorazione": "Lucido",
+            "quantita": 7
+          },
+          {
+            "numero": "ME1421",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          },
+          {
+            "numero": "ME1464",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 4
+          },
+          {
+            "numero": "ME1159",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 7
+          },
+          {
+            "numero": "ME1105",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 11
+          },
+          {
+            "numero": "ME1103",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 10
+          },
+          {
+            "numero": "ME1102",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 10
+          },
+          {
+            "numero": "ME1929",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 5
+          },
+          {
+            "numero": "ME1928",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 7
+          },
+          {
+            "numero": "ME1926",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          },
+          {
+            "numero": "ME1801",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 11
+          },
+          {
+            "numero": "ME1800",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "ME1798",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 8
+          },
+          {
+            "numero": "ME1797",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 8
+          },
+          {
+            "numero": "ME1796",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          },
+          {
+            "numero": "ME1784",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 6
+          },
+          {
+            "numero": "ME1775",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 4
+          },
+          {
+            "numero": "ME1773",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 12
+          },
+          {
+            "numero": "ME1750",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 5
+          },
+          {
+            "numero": "ME1659",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "ME1657",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 6
+          },
+          {
+            "numero": "ME1401",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "ME0469-15",
+            "spessore": "1/2",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          },
+          {
+            "numero": "ME1771",
+            "spessore": "1/2",
+            "lavorazione": "Lucido",
+            "quantita": 15
+          },
+          {
+            "numero": "IN1273",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          },
+          {
+            "numero": "IN1237",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          }
+        ]
+      },
+      {
+        "nome": "Onice Bianco Commerciale",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME0467-15",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          }
+        ]
+      },
+      {
+        "nome": "ONICE BIANCO EXTRA",
+        "alias": [],
+        "spessori": [
+          1.6
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1338",
+            "spessore": "1.6",
+            "lavorazione": "Lucido",
+            "quantita": 10
+          },
+          {
+            "numero": "IN1336",
+            "spessore": "1.6",
+            "lavorazione": "Lucido",
+            "quantita": 15
+          }
+        ]
+      },
+      {
+        "nome": "Onice Champagne",
+        "alias": [],
+        "spessori": [
+          1,
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1787",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 6
+          },
+          {
+            "numero": "ME1785",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 7
+          },
+          {
+            "numero": "ME1658",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 6
+          },
+          {
+            "numero": "ME1777",
+            "spessore": "1/2",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          }
+        ]
+      },
+      {
+        "nome": "Onice Coca Cola",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1234",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 5
+          }
+        ]
+      },
+      {
+        "nome": "Onice Cristallo",
+        "alias": [],
+        "spessori": [
+          1.8,
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1341",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          },
+          {
+            "numero": "IN1016",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "IN1363",
+            "spessore": "1.8",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          },
+          {
+            "numero": "IN1364",
+            "spessore": "1.8",
+            "lavorazione": "Lucido",
+            "quantita": 33
+          }
+        ]
+      },
+      {
+        "nome": "Onice Gioiello",
+        "alias": [],
+        "spessori": [
+          1.7
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1626",
+            "spessore": "1.7",
+            "lavorazione": "Lucido",
+            "quantita": 13
+          }
+        ]
+      },
+      {
+        "nome": "Onice Grey",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1887",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 31
+          }
+        ]
+      },
+      {
+        "nome": "Onice Ivory",
+        "alias": [],
+        "spessori": [
+          1,
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME0653-16",
+            "spessore": "1",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          },
+          {
+            "numero": "ME1913",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "ME1910",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 26
+          }
+        ]
+      },
+      {
+        "nome": "Onice Lime",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1099",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 7
+          }
+        ]
+      },
+      {
+        "nome": "Onice Miele",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1218",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "ME1989",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 30
+          },
+          {
+            "numero": "ME1988",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 4
+          }
+        ]
+      },
+      {
+        "nome": "Onice Nero",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME0378-14",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          },
+          {
+            "numero": "ME0377-14",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          }
+        ]
+      },
+      {
+        "nome": "Onice Ocean Blue",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1374",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 6
+          }
+        ]
+      },
+      {
+        "nome": "Onice Orange",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME2029",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 55
+          },
+          {
+            "numero": "ME2030",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 18
+          },
+          {
+            "numero": "ME1613",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 36
+          }
+        ]
+      },
+      {
+        "nome": "Onice Pistacchio",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1671",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          },
+          {
+            "numero": "ME1672",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 15
+          }
+        ]
+      },
+      {
+        "nome": "Onice Rainbow",
+        "alias": [],
+        "spessori": [
+          1.8
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1403",
+            "spessore": "1.8",
+            "lavorazione": "Lucido",
+            "quantita": 7
+          }
+        ]
       },
       {
         "nome": "Onice Rosa",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2,
+          3
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1622",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "ME1621",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "ME1903",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 8
+          },
+          {
+            "numero": "ME1591",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          },
+          {
+            "numero": "ME1585",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 5
+          },
+          {
+            "numero": "ME1243",
+            "spessore": "3",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "ME1623",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 4
+          },
+          {
+            "numero": "ME1594",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 7
+          },
+          {
+            "numero": "ME1593",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 4
+          },
+          {
+            "numero": "ME1587",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          },
+          {
+            "numero": "ME1520",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 6
+          },
+          {
+            "numero": "ME1519",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 10
+          },
+          {
+            "numero": "ME1353",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          },
+          {
+            "numero": "ME1239",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          }
+        ]
+      },
+      {
+        "nome": "Onice Rosso",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1944",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 31
+          }
+        ]
+      },
+      {
+        "nome": "Onice Seta",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME0110-12",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 29
+          },
+          {
+            "numero": "ME0109-12",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 21
+          }
+        ]
+      },
+      {
+        "nome": "Onice Vanilla",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1754",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 6
+          }
+        ]
       },
       {
         "nome": "Onice Verde",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1686",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "ME1488",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "ME2041",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 31
+          },
+          {
+            "numero": "ME1893",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "ME1894",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 20
+          },
+          {
+            "numero": "ME1141",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          },
+          {
+            "numero": "ME1685",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          },
+          {
+            "numero": "ME1676",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          },
+          {
+            "numero": "ME1552",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          },
+          {
+            "numero": "ME1551",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 4
+          },
+          {
+            "numero": "ME1550",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          }
+        ]
+      },
+      {
+        "nome": "Onice Verde Giada",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME2049",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 61
+          },
+          {
+            "numero": "ME1450",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          },
+          {
+            "numero": "ME1449",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          }
+        ]
       },
       {
         "nome": "Onice Verde Light",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          0.6,
+          1.1,
+          2
+        ],
+        "lavorazioni": [
+          "Lucido",
+          "Resinato",
+          "Retinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1018",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 14
+          },
+          {
+            "numero": "ME1011",
+            "spessore": "0.6",
+            "lavorazione": "Retinato",
+            "quantita": 4
+          },
+          {
+            "numero": "ME1016",
+            "spessore": "2",
+            "lavorazione": "Resinato",
+            "quantita": 5
+          },
+          {
+            "numero": "ME1012",
+            "spessore": "1.1",
+            "lavorazione": "Lucido",
+            "quantita": 9
+          },
+          {
+            "numero": "ME1017",
+            "spessore": "1.1/2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          },
+          {
+            "numero": "ME1002",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 9
+          }
+        ]
+      },
+      {
+        "nome": "Onice Verde Smeraldo",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN0672-17",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          }
+        ]
+      },
+      {
+        "nome": "Oyster White",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1695",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 10
+          }
+        ]
+      },
+      {
+        "nome": "Palissandro Bluette",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido",
+          "Patinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME2026",
+            "spessore": "2",
+            "lavorazione": "Lucido, Patinato",
+            "quantita": 58
+          }
+        ]
+      },
+      {
+        "nome": "Palissandro Classico",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME2063",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 54
+          },
+          {
+            "numero": "ME2036",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 19
+          }
+        ]
+      },
+      {
+        "nome": "Panda White",
+        "alias": [],
+        "spessori": [
+          1.8
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1340",
+            "spessore": "1.8",
+            "lavorazione": "Lucido",
+            "quantita": 15
+          }
+        ]
+      },
+      {
+        "nome": "Paonazzo",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1430",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 11
+          }
+        ]
       },
       {
         "nome": "Patagonia",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2,
+          3
+        ],
+        "lavorazioni": [
+          "Lucido",
+          "Retinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1371",
+            "spessore": "2/3",
+            "lavorazione": "Lucido, Retinato",
+            "quantita": 18
+          },
+          {
+            "numero": "ME2010",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          },
+          {
+            "numero": "ME1896",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          }
+        ]
+      },
+      {
+        "nome": "Patagonia Green",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1697",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 4
+          }
+        ]
+      },
+      {
+        "nome": "Persian Blue",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1871",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 47
+          }
+        ]
+      },
+      {
+        "nome": "Petrified Wood",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN0537-15",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          }
+        ]
       },
       {
         "nome": "Pietra Grey",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          1,
+          2
+        ],
+        "lavorazioni": [
+          "Levigato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1507",
+            "spessore": "2",
+            "lavorazione": "Levigato",
+            "quantita": 6
+          },
+          {
+            "numero": "ME1606",
+            "spessore": "1/2",
+            "lavorazione": "Levigato",
+            "quantita": 25
+          },
+          {
+            "numero": "ME1523",
+            "spessore": "2",
+            "lavorazione": "Levigato",
+            "quantita": 1
+          }
+        ]
+      },
+      {
+        "nome": "Prestige Black",
+        "alias": [],
+        "spessori": [
+          2,
+          3
+        ],
+        "lavorazioni": [
+          "Lucido",
+          "Satinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1190",
+            "spessore": "2/3",
+            "lavorazione": "Lucido, Satinato",
+            "quantita": 60
+          }
+        ]
+      },
+      {
+        "nome": "PURE NOIRE",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1117",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 10
+          }
+        ]
+      },
+      {
+        "nome": "Quarzite Cristallo",
+        "alias": [],
+        "spessori": [
+          1.05,
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME0885-18",
+            "spessore": "1.05",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "ME1937",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 53
+          },
+          {
+            "numero": "ME1802",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 18
+          }
+        ]
       },
       {
         "nome": "Quarzite Cristallo Extra",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1619",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          }
+        ]
+      },
+      {
+        "nome": "Quarzite Da Vinci",
+        "alias": [],
+        "spessori": [
+          2,
+          3
+        ],
+        "lavorazioni": [
+          "Lucido",
+          "Retinato+resinato+grezzo"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1314",
+            "spessore": "3",
+            "lavorazione": "Retinato+resinato+grezzo",
+            "quantita": 1
+          },
+          {
+            "numero": "ME1845",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 58
+          },
+          {
+            "numero": "ME1724",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 3
+          }
+        ]
+      },
+      {
+        "nome": "Quarzite Exotic",
+        "alias": [],
+        "spessori": [
+          3
+        ],
+        "lavorazioni": [
+          "Satinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1417",
+            "spessore": "3",
+            "lavorazione": "Satinato",
+            "quantita": 13
+          }
+        ]
+      },
+      {
+        "nome": "Quarzo Rosa",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN0681-17",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 20
+          }
+        ]
       },
       {
         "nome": "Red Jasper",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1825",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          }
+        ]
+      },
+      {
+        "nome": "ROSA EGEO",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1321",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 7
+          }
+        ]
+      },
+      {
+        "nome": "Rosso Damasco",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME0335-14",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          }
+        ]
+      },
+      {
+        "nome": "Rosso Lepanto",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Levigato",
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME2052",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          },
+          {
+            "numero": "ME2051",
+            "spessore": "2",
+            "lavorazione": "Levigato, Lucido",
+            "quantita": 2
+          },
+          {
+            "numero": "ME2050",
+            "spessore": "2",
+            "lavorazione": "Levigato",
+            "quantita": 42
+          }
+        ]
       },
       {
         "nome": "Rosso Martini",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1419",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 13
+          }
+        ]
       },
       {
         "nome": "Sahara Noire",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1270",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 10
+          }
+        ]
+      },
+      {
+        "nome": "Sequoia",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME0777-17",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 4
+          }
+        ]
+      },
+      {
+        "nome": "Seven Seas",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1430",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 7
+          }
+        ]
+      },
+      {
+        "nome": "Siberian White",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1296",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 13
+          },
+          {
+            "numero": "ME1125",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 9
+          }
+        ]
+      },
+      {
+        "nome": "Silver Wave",
+        "alias": [],
+        "spessori": [
+          1.6,
+          2
+        ],
+        "lavorazioni": [
+          "Levigato",
+          "Lucido",
+          "Sabbiato + trattato idro",
+          "Satinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1221",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "IN1395",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 4
+          },
+          {
+            "numero": "IN1301",
+            "spessore": "1.6",
+            "lavorazione": "Sabbiato + trattato idro, Levigato, Satinato",
+            "quantita": 16
+          }
+        ]
+      },
+      {
+        "nome": "Sky Onyx",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1083",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 15
+          }
+        ]
       },
       {
         "nome": "Sodalite Blue Essential",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          1.5,
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1352",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 45
+          },
+          {
+            "numero": "IN1354",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 6
+          },
+          {
+            "numero": "ME0875-18",
+            "spessore": "1.5/2",
+            "lavorazione": "Lucido",
+            "quantita": 10
+          }
+        ]
+      },
+      {
+        "nome": "Sodalite Blue Extra",
+        "alias": [],
+        "spessori": [
+          1.5,
+          2,
+          4
+        ],
+        "lavorazioni": [
+          "Lucido",
+          "Retinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1539",
+            "spessore": "1.5/2/4",
+            "lavorazione": "Lucido, Retinato",
+            "quantita": 6
+          },
+          {
+            "numero": "IN1353",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 24
+          }
+        ]
+      },
+      {
+        "nome": "Sodalite Blue Premium",
+        "alias": [],
+        "spessori": [
+          3
+        ],
+        "lavorazioni": [
+          "Lucido macchia aperta"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME0593-16",
+            "spessore": "3",
+            "lavorazione": "Lucido macchia aperta",
+            "quantita": 1
+          }
+        ]
       },
       {
         "nome": "Sodalite Blue Super Premium",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          1,
+          2,
+          2.5
+        ],
+        "lavorazioni": [
+          "Lucido",
+          "Retinato",
+          "Sabbiato",
+          "Sandwaterjet"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1541",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 4
+          },
+          {
+            "numero": "ME1538",
+            "spessore": "2/2.5",
+            "lavorazione": "Lucido, Retinato",
+            "quantita": 7
+          },
+          {
+            "numero": "ME1439",
+            "spessore": "2",
+            "lavorazione": "Sandwaterjet, Sabbiato",
+            "quantita": 9
+          },
+          {
+            "numero": "IN1269",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "IN0910",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "ME1188",
+            "spessore": "1/2",
+            "lavorazione": "Lucido",
+            "quantita": 6
+          },
+          {
+            "numero": "IN1347",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          }
+        ]
+      },
+      {
+        "nome": "Statuario",
+        "alias": [],
+        "spessori": [
+          1,
+          2
+        ],
+        "lavorazioni": [
+          "Levigato",
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1359",
+            "spessore": "2",
+            "lavorazione": "Levigato, Lucido",
+            "quantita": 42
+          },
+          {
+            "numero": "ME0955-18",
+            "spessore": "1",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          }
+        ]
+      },
+      {
+        "nome": "Super White",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido",
+          "Satinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1712",
+            "spessore": "2",
+            "lavorazione": "Satinato, Lucido",
+            "quantita": 23
+          },
+          {
+            "numero": "ME1599",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 8
+          },
+          {
+            "numero": "ME1544",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 2
+          }
+        ]
+      },
+      {
+        "nome": "Taj Mahal",
+        "alias": [],
+        "spessori": [
+          1,
+          2,
+          3
+        ],
+        "lavorazioni": [
+          "Levigato",
+          "Lucido",
+          "Patinato",
+          "Satinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1425",
+            "spessore": "3",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "ME1939",
+            "spessore": "2",
+            "lavorazione": "Satinato",
+            "quantita": 53
+          },
+          {
+            "numero": "ME1931",
+            "spessore": "2/3",
+            "lavorazione": "Lucido, Levigato",
+            "quantita": 17
+          },
+          {
+            "numero": "ME1907",
+            "spessore": "2",
+            "lavorazione": "Satinato",
+            "quantita": 7
+          },
+          {
+            "numero": "ME1839",
+            "spessore": "1/2",
+            "lavorazione": "Lucido, Patinato",
+            "quantita": 3
+          }
+        ]
+      },
+      {
+        "nome": "Tobacco Brown",
+        "alias": [],
+        "spessori": [
+          1.8
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1021",
+            "spessore": "1.8",
+            "lavorazione": "Lucido",
+            "quantita": 5
+          }
+        ]
+      },
+      {
+        "nome": "Travertino Classico",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Levigato",
+          "Patinato",
+          "Stuccato e levigato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1899",
+            "spessore": "2",
+            "lavorazione": "Patinato",
+            "quantita": 6
+          },
+          {
+            "numero": "IN1263",
+            "spessore": "2",
+            "lavorazione": "Stuccato e levigato, Levigato",
+            "quantita": 2
+          }
+        ]
       },
       {
         "nome": "Travertino Silver",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Stuccato e levigato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1751",
+            "spessore": "2",
+            "lavorazione": "Stuccato e levigato",
+            "quantita": 3
+          }
+        ]
+      },
+      {
+        "nome": "Travertino Silver Blue",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Levigato",
+          "Lucido",
+          "Satinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1688",
+            "spessore": "2",
+            "lavorazione": "Satinato, Levigato, Lucido",
+            "quantita": 5
+          }
+        ]
+      },
+      {
+        "nome": "Tropical Storm",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido",
+          "Retinato+resinato+grezzo",
+          "Satinato"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1867",
+            "spessore": "2",
+            "lavorazione": "Satinato, Lucido, Retinato+resinato+grezzo",
+            "quantita": 28
+          }
+        ]
+      },
+      {
+        "nome": "Verde Alpi",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME2013",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 24
+          }
+        ]
+      },
+      {
+        "nome": "Verde Antigua",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME2005",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 47
+          }
+        ]
+      },
+      {
+        "nome": "Verde Atlantis",
+        "alias": [],
+        "spessori": [
+          2,
+          3
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN0682-17",
+            "spessore": "2/3",
+            "lavorazione": "Lucido",
+            "quantita": 9
+          }
+        ]
       },
       {
         "nome": "Verde Lepanto",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Levigato",
+          "Lucido",
+          "MICROPEC"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1737",
+            "spessore": "2",
+            "lavorazione": "Lucido, MICROPEC",
+            "quantita": 4
+          },
+          {
+            "numero": "ME1999",
+            "spessore": "2",
+            "lavorazione": "Levigato",
+            "quantita": 28
+          }
+        ]
+      },
+      {
+        "nome": "Verde Ming",
+        "alias": [],
+        "spessori": [
+          1,
+          1.8,
+          2,
+          3
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1290",
+            "spessore": "1",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          },
+          {
+            "numero": "IN1394",
+            "spessore": "1.8",
+            "lavorazione": "Lucido",
+            "quantita": 15
+          },
+          {
+            "numero": "ME1257",
+            "spessore": "2/3",
+            "lavorazione": "Lucido",
+            "quantita": 5
+          }
+        ]
+      },
+      {
+        "nome": "Verde Saint Denis",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME1879",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 5
+          }
+        ]
       },
       {
         "nome": "Volakas",
-        "alias": []
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Levigato",
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1405",
+            "spessore": "2",
+            "lavorazione": "Levigato",
+            "quantita": 20
+          },
+          {
+            "numero": "IN1319",
+            "spessore": "2",
+            "lavorazione": "Lucido, Levigato",
+            "quantita": 6
+          }
+        ]
+      },
+      {
+        "nome": "Waterfall Green",
+        "alias": [],
+        "spessori": [
+          1.8
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN1342",
+            "spessore": "1.8",
+            "lavorazione": "Lucido",
+            "quantita": 5
+          }
+        ]
+      },
+      {
+        "nome": "White Pearl",
+        "alias": [],
+        "spessori": [
+          2
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "ME0635-16",
+            "spessore": "2",
+            "lavorazione": "Lucido",
+            "quantita": 9
+          }
+        ]
+      },
+      {
+        "nome": "White Quartz",
+        "alias": [],
+        "spessori": [
+          1.6
+        ],
+        "lavorazioni": [
+          "Lucido"
+        ],
+        "blocchi": [
+          {
+            "numero": "IN0534-15",
+            "spessore": "1.6",
+            "lavorazione": "Lucido",
+            "quantita": 1
+          }
+        ]
       }
     ]
   },
